@@ -22,5 +22,13 @@ un registro de cambios en el servidor.
 ![Windows Update](photos_AD/windows_server_12.png)
 ![Rastreador de apagado](photos_AD/windows_server_11.png)
 
-## Siguiente paso
+## ✅ ¿Qué hemos conseguido?
+
+- Configuración inicial del servidor completada
+- Sistema actualizado y listo para roles de servidor
+- Preparado para la instalación de Active Directory Domain Services
+
+---
+
+## ➡️ Siguiente paso
 
