@@ -50,7 +50,6 @@ operativo previo.
 
 - Instalación limpia de Windows Server 2022 en entorno virtualizado
 - Sistema operativo configurado y listo para administración
-- Base preparada para la instalación de Active Directory Domain Services
 
 ---
 
