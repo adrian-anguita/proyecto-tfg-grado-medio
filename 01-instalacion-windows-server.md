@@ -46,5 +46,14 @@ operativo previo.
 ![Tipo de instalación](photos_AD/windows_server_06.png)
 ![Server Manager](photos_AD/windows_server_10.png)
 
-## Siguiente paso
-Post install.
+## ✅ ¿Qué hemos conseguido?
+
+- Instalación limpia de Windows Server 2022 en entorno virtualizado
+- Sistema operativo configurado y listo para administración
+- Base preparada para la instalación de Active Directory Domain Services
+
+---
+
+## ➡️ Siguiente paso
+
+[02 — Post instalación Windows Server](./02-post-instalacion-windows-server.md)
