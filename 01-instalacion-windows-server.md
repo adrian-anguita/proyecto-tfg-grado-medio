@@ -48,8 +48,9 @@ operativo previo.
 
 ## ✅ ¿Qué hemos conseguido?
 
+- Máquina virtual creada en VirtualBox con los recursos adecuados
 - Instalación limpia de Windows Server 2022 en entorno virtualizado
-- Sistema operativo configurado y listo para administración
+- Sistema operativo arrancado y listo para su configuración inicial
 
 ---
 
