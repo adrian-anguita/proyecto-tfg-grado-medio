@@ -1,4 +1,4 @@
-## Post-instalación
+# 02 - Post-instalación
 
 ### Guest Additions
 Se instalaron las VirtualBox Guest Additions para habilitar:
