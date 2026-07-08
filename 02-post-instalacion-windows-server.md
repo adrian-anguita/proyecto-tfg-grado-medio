@@ -70,7 +70,8 @@ un equilibrio adecuado entre rendmiento y consumo.
 - Servidor preparado con las Guest Additions instaladas para mejor rendimiento
 - Sistema actualizado con los ultimos parches de seguridad de Windows Update
 - Nombre del servidor cambiado a **AD01** siguiendo nomenclatura empresarial
-- Plan de energía revisado para garantizar diponibilidad continua.
+- Cambio de zona horaria para sincronización correcta
+- Plan de energía revisado para garantizar diponibilidad continua
 
 ---
 
