@@ -25,7 +25,36 @@ un registro de cambios en el servidor, con Alt+F4 tendremos acceso.
 
 Cambiar el nombre del servidor antes de instalar Active Directory 
 es importante. Una vez promovido a Domain Controller, cambiar el nombre 
-requiere pasos adicionales y puede causar problemas en el dominio.
+requiere pasos adicionales y puede causar inconsistencias en el dominio.
+Es una buena práctica realizarlo antes de instalar cualquier rol.
+
+La nomenclatura sigue el estándar empresarial: funcion (AD) + número
+de instancia (01). En un entorno real con múltiples servidores, esta
+nomenclatura permite identificar rápidamente cada máquina y su función
+en la red.
+
+## Configuración de zona horaria
+Kerberos, el protocolo de autenticación que usa Active Directory,
+es extremadamente sensible a las diferencias horarias entre máquinas. 
+Si hay mas de **5 minutos de diferencia** entre el servidor y cualquier
+cliente del mundo, Kerberos rechaza la autenticación y los usuarios no
+podrán iniciar sesión.
+
+En un entorno con múltiples servidores y clientes, todos deben estar 
+sincronizados con la misma zona horaria y fuente de tiempo. El 
+Domain Controller actúa como servidor NTP para el resto de máquinas 
+del dominio. 
+
+## Opciones de energía
+Se revisó la configuración de energía del sistema para garantizar un 
+funcionamiento continuo del servidor. Un servidor debe estar disponible 
+24/7. Windows Server a diferencia de Windows de escritorio, elimina la 
+opción de suspension por diseño, ya que un servidor nunca debe suspenderse. 
+
+En entornos de producción con cargas elevadas puede optarse por el plan 
+**Alto rendimiento** para priorizar el rendimiento sobre el ahorro de energía. 
+En mi caso y para este pryecto lo mantendre predeterminado, ya que ofrece 
+un equilibrio adecuado entre rendmiento y consumo.
 
 ## Capturas
 ![Instalación Guest Additions](photos_AD/windows_server_08.png) 
@@ -33,14 +62,18 @@ requiere pasos adicionales y puede causar problemas en el dominio.
 ![Windows Update](photos_AD/windows_server_12.png)
 ![Rastreador de apagado](photos_AD/windows_server_11.png)
 ![Cambio de nombre del servidor](photos_AD/windows_server_29.png)
+![Cambio de zona horaria](photos_AD/windows_server_30.png) 
+![Opcion de energía](photos_AD/windows_server_31.png)
 
 ## ✅ ¿Qué hemos conseguido?
 
-- Configuración inicial del servidor completada
-- Sistema actualizado y listo para roles de servidor
-- Preparado para la instalación de Active Directory Domain Services
+- Servidor preparado con las Guest Additions instaladas para mejor rendimiento
+- Sistema actualizado con los ultimos parches de seguridad de Windows Update
+- Nombre del servidor cambiado a **AD01** siguiendo nomenclatura empresarial
+- Plan de energía revisado para garantizar diponibilidad continua.
 
 ---
 
 ## ➡️ Siguiente paso
 
+[03 - Configuración de red](./03-configuracion-red.md)
