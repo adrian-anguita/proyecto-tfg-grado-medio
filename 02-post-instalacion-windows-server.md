@@ -28,7 +28,7 @@ es importante. Una vez promovido a Domain Controller, cambiar el nombre
 requiere pasos adicionales y puede causar inconsistencias en el dominio.
 Es una buena práctica realizarlo antes de instalar cualquier rol.
 
-La nomenclatura sigue el estándar empresarial: funcion (AD) + número
+La nomenclatura sigue el estándar empresarial: función (AD) + número
 de instancia (01). En un entorno real con múltiples servidores, esta
 nomenclatura permite identificar rápidamente cada máquina y su función
 en la red.
@@ -36,7 +36,7 @@ en la red.
 ## Configuración de zona horaria
 Kerberos, el protocolo de autenticación que usa Active Directory,
 es extremadamente sensible a las diferencias horarias entre máquinas. 
-Si hay mas de **5 minutos de diferencia** entre el servidor y cualquier
+Si hay más de **5 minutos de diferencia** entre el servidor y cualquier
 cliente del mundo, Kerberos rechaza la autenticación y los usuarios no
 podrán iniciar sesión.
 
@@ -48,13 +48,13 @@ del dominio.
 ## Opciones de energía
 Se revisó la configuración de energía del sistema para garantizar un 
 funcionamiento continuo del servidor. Un servidor debe estar disponible 
-24/7. Windows Server a diferencia de Windows de escritorio, elimina la 
-opción de suspension por diseño, ya que un servidor nunca debe suspenderse. 
+24/7. Windows Server, a diferencia de Windows de escritorio, elimina la 
+opción de suspensión por diseño, ya que un servidor nunca debe suspenderse. 
 
-En entornos de producción con cargas elevadas puede optarse por el plan 
+En entornos de producción con cargas elevadas, puede optarse por el plan 
 **Alto rendimiento** para priorizar el rendimiento sobre el ahorro de energía. 
-En mi caso y para este pryecto lo mantendre predeterminado, ya que ofrece 
-un equilibrio adecuado entre rendmiento y consumo.
+En mi caso y para este proyecto lo mantendré predeterminado, ya que ofrece 
+un equilibrio adecuado entre rendimiento y consumo.
 
 ## Capturas
 ![Instalación Guest Additions](photos_AD/windows_server_08.png) 
@@ -68,10 +68,10 @@ un equilibrio adecuado entre rendmiento y consumo.
 ## ✅ ¿Qué hemos conseguido?
 
 - Servidor preparado con las Guest Additions instaladas para mejor rendimiento
-- Sistema actualizado con los ultimos parches de seguridad de Windows Update
+- Sistema actualizado con los últimos parches de seguridad de Windows Update
 - Nombre del servidor cambiado a **AD01** siguiendo nomenclatura empresarial
 - Cambio de zona horaria para sincronización correcta
-- Plan de energía revisado para garantizar diponibilidad continua
+- Plan de energía revisado para garantizar disponibilidad continua
 
 ---
 
