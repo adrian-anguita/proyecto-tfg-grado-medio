@@ -32,7 +32,6 @@ simulando un entorno real de empresa con controlador de dominio, DNS y DHCP.
 
 ---
 
-## 👤 Autor
-
-**Adrián Rodríguez Anguita**  
+## 👤
+ 
 [GitHub](https://github.com/adrian-anguita) · [LinkedIn](https://www.linkedin.com/in/adrian-rodriguez-anguita-56670225a/)
