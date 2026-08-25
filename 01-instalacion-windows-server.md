@@ -6,9 +6,9 @@ en entorno virtualizado con VirtualBox como base del laboratorio
 de Active Directory.
 
 ## Entorno
-- Hipervisor: Oracle VirtualBox 7.2.8
-- ISO: Windows Server 2022 Standard Evaluation (180 días)
-- Nombre de la VM: AD01
+- **Hipervisor:** Oracle VirtualBox 7.2.8
+- **ISO:** Windows Server 2022 Standard Evaluation (180 días)
+- **Nombre de la VM:** AD01
 
 ## Configuración de la VM
 
